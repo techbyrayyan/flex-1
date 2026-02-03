@@ -1,0 +1,498 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* ==================navbar====================== */
+.navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    margin-left: 30px;
+    font-size: 20px;
+}
+
+.icons {
+    font-size: 20px;
+}
+
+/* =======================hrader====================== */
+
+header {
+    width: 90%;
+    height: 500px;
+    background-image: url(../img/img-001-copyright.jpg);
+    background-position: center;
+    background-size: cover;
+    margin: 0 auto;
+    background-repeat: no-repeat;
+}
+
+header h1 {
+    color: white;
+    font-size: 50px;
+    padding: 20px;
+}
+
+header p {
+    font-size: 20px;
+    color: white;
+    padding: 20px;
+}
+
+.header-btn {
+    width: 125px;
+    height: 50px;
+    background-color: rgb(217, 160, 105);
+    border: white;
+    margin: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.header-btn:hover {
+    background-color: aliceblue;
+}
+
+
+
+
+/* ===========================about==================== */
+
+.about {
+    width: 100%;
+    height: 100vh;
+    /* background-color:lightgrey; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+
+}
+
+.about-content {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: left;
+    line-height: 1.5;
+}
+
+.about-content p {
+    font-size: 30px;
+    text-align: center;
+}
+
+.about-headings h1:nth-of-type(1) {
+    font-size: 50px;
+}
+
+.about-headings h4 {
+    margin-left: 5px;
+}
+
+/* ===========================portfolio============================ */
+.portfolio {
+    display: flex;
+    width: 100%;
+
+    /* background-color: lightgray; */
+
+}
+
+.portfolio img {
+
+    padding: 50px;
+
+}
+
+.section-3 {
+    margin-left: 80px;
+    margin-top: 50px;
+}
+
+.portfolio-content p {
+    font-size: 20px;
+    padding-left: 60px;
+}
+
+h4 {
+    padding-left: 60px;
+    font-size: 20px;
+}
+
+h2 {
+    padding-left: 60px;
+    padding-top: 10px;
+    font-size: 50px;
+}
+
+.portfolio-images {
+
+    padding-top: 50px;
+    margin-left: 40px;
+}
+
+/* =======================shop================= */
+.shop-images {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+
+/* ============================blog=========================== */
+.blog {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: lightgray;
+    width: 100%;
+    height: 100vh;
+}
+
+.gallery {
+    display: flex;
+    gap: 60px;
+    overflow: hidden;
+}
+
+.gallery img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.gallery img:hover {
+    transform: scale(1.2);
+}
+
+.img-container h3 {
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.img-container h4 {
+    margin-top: 10px;
+    font-size: 20px;
+    margin-right: 60px;
+}
+
+
+.btn-1 {
+    font-size: 15px;
+    height: 50px;
+    width: 200px;
+    color: white;
+    background-color: rgb(217, 160, 105);
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border: white;
+}
+
+.btn-1:hover {
+    background-color: aliceblue;
+    color: black;
+}
+
+/* ==========================footer===================== */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #000;
+}
+
+.footer div {
+    flex: 1;
+    margin: 10px;
+    min-width: 200px;
+}
+
+.footer h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+}
+
+.logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 120px;
+    height: 40px;
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.checkbox input {
+    margin-right: 5px;
+}
+
+.headline {
+    flex: 2;
+    text-align: right;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 10px;
+    }
+
+    .nav-links a {
+        font-size: 18px;
+        margin: 10px;
+    }
+
+    header {
+        height: 400px;
+    }
+
+    header h1 {
+        font-size: 40px;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+    .about {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portfolio {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .portfolio img {
+        padding: 20px;
+        width: 80%;
+    }
+
+    .shop-images {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .blog {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    .blog-img {
+        flex-direction: column;
+    }
+
+    .blog-img h4 {
+        margin-right: 0;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer div {
+        margin-bottom: 20px;
+    }
+
+    .headline {
+        text-align: center;
+        font-size: 1.5em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    header {
+        height: 300px;
+    }
+
+    header h1 {
+        font-size: 35px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    .about-headings h1:nth-of-type(1) {
+        font-size: 40px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portfolio-content p,
+    h4,
+    h2 {
+        padding-left: 20px;
+        font-size: 18px;
+    }
+
+    .portfolio-images {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .shop-images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .blog-img {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .newsletter input {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+        margin: 5px 0;
+    }
+
+    header {
+        height: 250px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .header-btn {
+        width: 100px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .about-headings h1:nth-of-type(1) {
+        font-size: 30px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+
+    .portfolio-content p,
+    h4,
+    h2 {
+        font-size: 16px;
+        padding-left: 10px;
+    }
+
+    .shop-images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .blog-img h3 {
+        font-size: 25px;
+    }
+
+    .blog-img h4 {
+        font-size: 18px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer h3 {
+        font-size: 1em;
+    }
+}
